@@ -1,0 +1,54 @@
+
+gg.toast(os.date('tele:yosf_xv'))
+  function OS1()
+    MN1 = gg.multiChoice({
+     'سكربت بكج انيستا + شو تايم ',
+        '❗ خروج ❗'
+    }, nil, 'انضم للتلكرام')
+    if MN1 == nil then
+    else
+      if MN1[1] == true then
+        wh1()
+      end
+     
+      
+     if MN1[2] == true then
+        OS2()
+     end
+     if MN1[3] == true then
+        OS2()
+      end
+      end
+     XGCK = -1
+  end
+  function wh1()
+gg.setRanges(gg.REGION_C_DATA)
+gg.searchNumber("1065353216;720;486;30000;1001:17", gg.TYPE_FLOAT, false, gg.SIGN_EQUAL, 0, -1, 0)
+gg.searchNumber("1065353216;720;486;30000;1001:17", gg.TYPE_DWORD, false, gg.SIGN_EQUAL, 0, -1, 0)
+gg.refineNumber("1065353216", gg.TYPE_DWORD, false, gg.SIGN_EQUAL, 0, -1, 0)
+revert = gg.getResults(10, nil, nil, nil, nil, nil, nil, nil, nil)
+gg.editAll("1066999999", gg.TYPE_DWORD)
+end
+
+function OS2()
+    gg.toast('🛡️FREE HGT🛡️')
+    print('🛡️FREE HGT🛡️')
+    os.KELUAR()
+  end
+  cs = '🛡️FREE HGT🛡'
+  while true do
+      if gg.isVisible(true) then
+      XGCK = 1
+      gg.setVisible(false)
+    end
+    gg.clearResults()
+    if XGCK == 1 then
+      OS1()
+    end
+    function OS2()
+    gg.toast('🛡️FREE HGT🛡️')
+    print('🛡️FREE HGT🛡️')
+    os.exit()
+   end
+  end
+
